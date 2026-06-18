@@ -1,0 +1,4 @@
+CS101|Database Systems|3
+CS102|Operating Systems|3
+CS103|Software Project|4
+CS104|Informatics Basics|2

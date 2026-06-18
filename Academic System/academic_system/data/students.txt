@@ -1,0 +1,3 @@
+STU001|Atheeb Nusri|atheeb@example.com
+STU002|Fathima Nusra|fathima@example.com
+STU003|Ahmad Rizky|ahmad@example.com
